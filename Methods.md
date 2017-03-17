@@ -25,3 +25,17 @@ cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, tim
 | body | Yes | No | This is the message content of the notification. |
 | time | Yes | No | This is the time delay to trigger the notification (in seconds). |
 | action(#) | No | No | These are string values that represent notification actions. |
+
+## setHandler
+Sample:
+```javascript
+cordova.plugins.ios10.simpleNotification.setHandler(function(actionName){console.log(actionName);});
+```
+
+This function takes in a single argument, which is the function you want to assign to handling notification and action clicks. When a notification body is clicked, the handler function will receive "com.apple.UNNotificationDefaultActionIdentifier". When an action is clicked, the function will receive the name of the action that was clicked.
+
+Example:
+```javascript
+cordova.plugins.ios10.simpleNotification.schedule("1","Title","","Test",0,"Action1", "Action2");
+```
+If Action1 was clicked, the handler would log the input (as the sample at the top of this section shows) "Action1" in the console.
