@@ -26,6 +26,20 @@ cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, tim
 | time | Yes | No | This is the time delay to trigger the notification (in seconds). |
 | action(#) | No | No | These are string values that represent notification actions. |
 
+Actions can be added like so:
+```javascript
+//No Actions
+cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, time)
+
+//One Action
+cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, time, action1)
+
+...
+
+//Four Actions (Max)
+cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, time, action1, action2, action3, action4)
+```
+
 ## setHandler
 Sample:
 ```javascript
