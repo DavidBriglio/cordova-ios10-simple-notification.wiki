@@ -39,3 +39,14 @@ Example:
 cordova.plugins.ios10.simpleNotification.schedule("1","Title","","Test",0,"Action1", "Action2");
 ```
 If Action1 was clicked, the handler would log the input (as the sample at the top of this section shows) "Action1" in the console.
+
+## remove
+
+This method will remove any pending or active notifications that match the ID parameter given.
+
+Sample:
+```javascript
+cordova.plugins.ios10.simpleNotification.schedule("1","Title","","Test",0,"Action1", "Action2");
+cordova.plugins.ios10.simpleNotification.remove("1");
+```
+The code above will schedule and immediately remove the notification, without the user seeing anything.
