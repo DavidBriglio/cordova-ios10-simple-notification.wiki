@@ -25,7 +25,7 @@ cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, tim
 | body | Yes | No | This is the message content of the notification. |
 | time | Yes | No | This is the time delay to trigger the notification (in seconds). |
 | payload | Yes | Yes | This is the content (string) that will be passed to the click handler. |
-| action(#) | No | No | These are string values that represent notification actions. **WARNING: Do not allow setting action text programmatically, because it may be used to execute unwanted javascript if triggered.**|
+| action(#) | No | No | These are string values that represent notification actions. **WARNING: Do not allow setting action text programmatically from an external source, because it may be used to execute unwanted javascript if triggered.**|
 
 Actions can be added like so:
 ```javascript
