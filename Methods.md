@@ -24,14 +24,11 @@ cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, tim
 | subtitle | Yes | Yes | This text shows in between the title and body. |
 | body | Yes | No | This is the message content of the notification. |
 | time | Yes | No | This is the time delay to trigger the notification (in seconds). |
-| payload | No | Yes | This is the content (string) that will be passed to the click handler. |
+| payload | Yes | Yes | This is the content (string) that will be passed to the click handler. |
 | action(#) | No | No | These are string values that represent notification actions. **WARNING: Do not allow setting action text programmatically, because it may be used to execute unwanted javascript if triggered.**|
 
 Actions can be added like so:
 ```javascript
-//No Actions or payload
-cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, time)
-
 //No Actions
 cordova.plugins.ios10.simpleNotification.schedule(id, title, subtitle, body, time, payload)
 
